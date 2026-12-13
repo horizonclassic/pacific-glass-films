@@ -200,12 +200,11 @@ Three self-hosted Google Fonts loaded via `next/font`: Sora (display/headings), 
 
 - `src/app/sitemap.ts` and `src/app/robots.ts` — auto-generated from `site.url`
 - `src/app/layout.tsx` — root `<Metadata>` with OG tags; per-page metadata is defined in each `page.tsx`
-- `src/app/opengraph-image.tsx` renders the 1200×630 share card at build time around `lockup.png`. `src/app/icon.png` and `apple-icon.png` are static outputs of the brand script. The share card does not print the domain while `site.url` is the placeholder.
-- Canonical URL and `metadataBase` derive from `site.url` — update that before going live
+- `src/app/opengraph-image.tsx` renders the 1200×630 share card at build time around `lockup.png`. `src/app/icon.png` and `apple-icon.png` are static outputs of the brand script.
+- Canonical URL, `metadataBase` and the share image's address derive from `site.url` (`https://pacificglassfilms.in`, the host `www` redirects to)
 
 ### Pre-launch checklist
 
-- Set `site.url` to the real domain (it still holds the previous brand's placeholder)
 - Rename and move the Google Business Profile so its name and address match `site.name` and `site.address` exactly
 - Set `site.social.google` to the real Google Business Profile URL (this also switches the map embed and directions links from the neighbourhood to the business name)
 - Set `site.geo` from the Business Profile map pin (currently Google's pin for the Sant Dnyaneshwar Nagar neighbourhood, not the shop)

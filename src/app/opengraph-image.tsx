@@ -129,8 +129,6 @@ export default function OgImage() {
           {site.motto.join(" • ").toUpperCase()}
         </div>
 
-        {/* The domain is left off until site.url carries the real one — the
-            current value is a placeholder from the previous brand. */}
         <div
           style={{
             display: "flex",

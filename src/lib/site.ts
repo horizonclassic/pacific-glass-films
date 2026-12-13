@@ -48,9 +48,9 @@ export const site = {
   /** The logo's three-word strapline, set in tracked gold capitals. */
   motto: ["Style", "Safety", "Privacy"] as const,
   category: "Window film, glass & blinds specialists",
-  // Placeholder carried over from the previous brand. Set the real domain
-  // before deploying: canonical URLs, the sitemap and the schema read it.
-  url: "https://hitechglassfilms.com",
+  // The live domain, without www or a trailing slash. Canonical URLs, the share
+  // image, the sitemap and the schema all read it.
+  url: "https://pacificglassfilms.in",
 
   /**
    * Verified Google rating, or null.
